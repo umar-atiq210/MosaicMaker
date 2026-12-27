@@ -1,0 +1,6 @@
+tiles/
+cifar10.tar.gz*
+*.exe
+*.png
+*.jpg
+*.jpeg
